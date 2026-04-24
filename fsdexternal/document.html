@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo">text</p>
+    <button onclick="changetext()">change text</button>
+    <button onclick="changebgcolor()">change background color</button>
+    <button onclick="hidepara()">hidepara</button>
+    <button onclick="showpara()">showpara</button>
+    <script>
+        function  changetext() {
+            document.getElementById("demo").textContent="text changed";
+         }
+          function changebgcolor(){
+            document.getElementById("demo").style.changebgcolor=red;
+         }
+          function hidepara(){
+            document.getElementById("demo").style.display="none";
+         }
+          function showpara(){
+            document.getElementById("demo").style.display="block";
+         }
+    </script>
+</body>
+</html>
